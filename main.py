@@ -21,6 +21,7 @@ def save_log(log):
 # print(load_log())
 
 def add_entry(subject, hours):
+    subject = subject.strip().title()
     log = load_log()
     entry = {
         'date': str(date.today()),
@@ -30,3 +31,16 @@ def add_entry(subject, hours):
     log.append(entry)
     save_log(log)
 
+def total_by_subject(log):
+    totals = {}
+    for entry in log:
+        subject = entry['subject']
+        hours = entry['hours']
+        totals[subject] = totals.get(subject, 0) + hours
+    return totals
+
+def top_subject(log):
+    totals = total_by_subject(log)
+    if not totals:
+        return None
+    return max(totals, key=totals.get)
