@@ -1,0 +1,14 @@
+[
+  {"date": "2026-12-06", "subject": "Python", "hours": 1.5},
+  {"date": "2026-12-06", "subject": "Maths", "hours": 1},
+  {"date": "2026-12-07", "subject": "Python", "hours": 2},
+  {"date": "2026-12-07", "subject": "Physics", "hours": 1},
+  {"date": "2026-12-08", "subject": "Maths", "hours": 2},
+  {"date": "2026-12-09", "subject": "Python", "hours": 1},
+  {"date": "2026-12-10", "subject": "Python", "hours": 1.5},
+  {"date": "2026-12-10", "subject": "Physics", "hours": 1.5},
+  {"date": "2026-12-11", "subject": "Maths", "hours": 1.5},
+  {"date": "2026-12-12", "subject": "Python", "hours": 2},
+  {"date": "2026-12-12", "subject": "Maths", "hours": 1},
+  {"date": "2026-12-13", "subject": "Python", "hours": 1}
+]
