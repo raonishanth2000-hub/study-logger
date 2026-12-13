@@ -3,3 +3,19 @@ from datetime import date
 
 LOG_FILE = 'log.json'
 
+def load_log():
+    try:
+        with open(LOG_FILE) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return []
+
+# print(load_log())
+
+def save_log(log):
+    with open(LOG_FILE, 'w') as f:
+        json.dump(log, f, indent=2)
+
+save_log([{'date': '2026-12-13', 'subject': 'Python', 'hours': 1.5}])
+
+print(load_log())
